@@ -5,13 +5,13 @@
 -->
 
 <div align="center">
-  <!-- Animated moving/typing hero banner -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00FF88&background=0B0F0C¢er=true&vCenter=true&width=900&height=120&lines=ANSH+DHAMA;JAVA+BACKEND+%26+DISTRIBUTED+SYSTEMS;SPRING+BOOT+%7C+POSTGRESQL+%7C+REDIS+%7C+KAFKA;BUILDING+RELIABLE+BACKEND+SYSTEMS;1100%2B+DSA+SOLVED+%7C+LEETCODE+KNIGHT+1900%2B"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F0C,50:003B25,100:00FF88&height=220&section=header&text=ANSH%20DHAMA&fontSize=52&fontColor=00FF88&fontAlignY=38&desc=JAVA%20BACKEND%20-%20DISTRIBUTED%20SYSTEMS%20-%20APPLIED%20AI&descSize=16&descAlignY=58&animation=twinkling"
     width="100%"
-    alt="Ansh Dhama Animated Banner"
+    alt="Ansh Dhama — Java Backend, Distributed Systems and Applied AI"
   />
 </div>
+
 
 <br/>
 
