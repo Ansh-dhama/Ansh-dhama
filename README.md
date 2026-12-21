@@ -6,11 +6,7 @@
 
 <div align="center">
   <!-- Animated header banner (no separate image file required) -->
-  <img
-    src="https://capsule-render.vercel.app/api?type=rounded&color=0:050A07,100:102A1D&height=210&section=header&text=ANSH%20DHAMA&fontSize=52&fontColor=00FF88&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20ENGINEER%20%7C%20JAVA%20%7C%20SPRING%20BOOT%20%7C%20DISTRIBUTED%20SYSTEMS&descSize=13&descAlignY=64&animation=fadeIn"
-    width="100%"
-    alt="Ansh Dhama — Software Development Engineer"
-  />
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F0C,50:003B25,100:00FF88&height=220&section=header&text=ANSH%20DHAMA&fontSize=52&fontColor=00FF88&fontAlignY=38&desc=JAVA%20BACKEND%20-%20DISTRIBUTED%20SYSTEMS%20-%20APPLIED%20AI&descSize=16&descAlignY=58&animation=twinkling" width="100%" alt="Ansh Dhama - Java Backend, Distributed Systems and Applied AI" />
 </div>
 
 <div align="center">
