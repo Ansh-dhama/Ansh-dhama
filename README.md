@@ -5,13 +5,13 @@
 -->
 
 <div align="center">
-  <!-- Animated header banner (no separate image file required) -->
   <img
-    src="https://capsule-render.vercel.app/api?type=rounded&color=0:050A07,100:102A1D&height=210§ion=header&text=ANSH%20DHAMA&fontSize=52&fontColor=00FF88&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20ENGINEER%20%7C%20JAVA%20%7C%20SPRING%20BOOT%20%7C%20DISTRIBUTED%20SYSTEMS&descSize=13&descAlignY=64&animation=fadeIn"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00FF88&background=0B0F0C¢er=true&vCenter=true&width=900&height=110&lines=ANSH+DHAMA;JAVA+BACKEND+%26+DISTRIBUTED+SYSTEMS;SPRING+BOOT+%7C+POSTGRESQL+%7C+REDIS+%7C+KAFKA;1100%2B+DSA+SOLVED+%7C+LEETCODE+KNIGHT+1900%2B"
     width="100%"
-    alt="Ansh Dhama — Software Development Engineer"
+    alt="Ansh Dhama Animated Banner"
   />
 </div>
+
 
 <div align="center">
   <!-- Animated typing line -->
