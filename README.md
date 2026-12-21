@@ -1,25 +1,19 @@
 <!--
   ANSH DHAMA | GitHub Profile README
   Theme: Black + Neon Green
-  Animated, in-README banner: Capsule Render + Readme Typing SVG
+  Animated, in-README banner: Readme Typing SVG + Capsule Render (no local image files needed)
 -->
 
 <div align="center">
+  <!-- Animated moving/typing hero banner -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00FF88&background=0B0F0C¢er=true&vCenter=true&width=900&height=110&lines=ANSH+DHAMA;JAVA+BACKEND+%26+DISTRIBUTED+SYSTEMS;SPRING+BOOT+%7C+POSTGRESQL+%7C+REDIS+%7C+KAFKA;1100%2B+DSA+SOLVED+%7C+LEETCODE+KNIGHT+1900%2B"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00FF88&background=0B0F0C¢er=true&vCenter=true&width=900&height=120&lines=ANSH+DHAMA;JAVA+BACKEND+%26+DISTRIBUTED+SYSTEMS;SPRING+BOOT+%7C+POSTGRESQL+%7C+REDIS+%7C+KAFKA;BUILDING+RELIABLE+BACKEND+SYSTEMS;1100%2B+DSA+SOLVED+%7C+LEETCODE+KNIGHT+1900%2B"
     width="100%"
     alt="Ansh Dhama Animated Banner"
   />
 </div>
 
-
-<div align="center">
-  <!-- Animated typing line -->
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF88¢er=true&vCenter=true&width=800&lines=Java+Backend+%26+Distributed+Systems;Spring+Boot+%7C+PostgreSQL+%7C+Redis+%7C+Kafka;Building+reliable+backend+systems;1100%2B+DSA+problems+solved+in+Java"
-    alt="Animated introduction"
-  />
-</div>
+<br/>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/ansh-dhama-java/">
