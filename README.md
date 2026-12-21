@@ -6,13 +6,17 @@
 
 <div align="center">
   <!-- Animated header banner (no separate image file required) -->
- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F0C,50:003B25,100:00FF88&height=220&section=header&text=ANSH%20DHAMA&fontSize=52&fontColor=00FF88&fontAlignY=38&desc=JAVA%20BACKEND%20-%20DISTRIBUTED%20SYSTEMS%20-%20APPLIED%20AI&descSize=16&descAlignY=58&animation=twinkling" width="100%" alt="Ansh Dhama - Java Backend, Distributed Systems and Applied AI" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=rounded&color=0:050A07,100:102A1D&height=210§ion=header&text=ANSH%20DHAMA&fontSize=52&fontColor=00FF88&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20ENGINEER%20%7C%20JAVA%20%7C%20SPRING%20BOOT%20%7C%20DISTRIBUTED%20SYSTEMS&descSize=13&descAlignY=64&animation=fadeIn"
+    width="100%"
+    alt="Ansh Dhama — Software Development Engineer"
+  />
 </div>
 
 <div align="center">
   <!-- Animated typing line -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF88&center=true&vCenter=true&width=800&lines=Java+Backend+%26+Distributed+Systems;Spring+Boot+%7C+PostgreSQL+%7C+Redis+%7C+Kafka;Building+reliable+backend+systems;1100%2B+DSA+problems+solved+in+Java"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF88¢er=true&vCenter=true&width=800&lines=Java+Backend+%26+Distributed+Systems;Spring+Boot+%7C+PostgreSQL+%7C+Redis+%7C+Kafka;Building+reliable+backend+systems;1100%2B+DSA+problems+solved+in+Java"
     alt="Animated introduction"
   />
 </div>
@@ -106,20 +110,21 @@ A modular backend for teleconsultation workflows, clinical triage support, payme
 | **AI & reliable events** | PII-redacted clinical briefs with Spring AI; asynchronous MinIO/Kafka lab-PDF processing with DLQ retries and the Transactional Outbox pattern. |
 
 <details>
-  <summary><b>Doctor-AI architecture overview</b></summary>
+<summary><b>Doctor-AI architecture overview</b></summary>
 
-  ```mermaid
-  flowchart LR
-      A[Client / API] --> B[Spring Boot Modules]
-      B --> C[Spring Security · JWT/RBAC]
-      B --> D[(PostgreSQL)]
-      B --> E[(Redis Cache & Locks)]
-      B --> F[Transactional Outbox]
-      F --> G[Apache Kafka]
-      G --> H[MinIO Lab Documents]
-      B --> I[Spring AI Clinical Briefs]
-      D --> J[Immutable Audit Logs]
-  ```
+```mermaid
+flowchart LR
+    A[Client / API] --> B[Spring Boot Modules]
+    B --> C[Spring Security · JWT/RBAC]
+    B --> D[(PostgreSQL)]
+    B --> E[(Redis Cache & Locks)]
+    B --> F[Transactional Outbox]
+    F --> G[Apache Kafka]
+    G --> H[MinIO Lab Documents]
+    B --> I[Spring AI Clinical Briefs]
+    D --> J[Immutable Audit Logs]
+```
+
 </details>
 
 ### ⚡ Mini Redis · Redis-like Key-Value Server
@@ -142,17 +147,27 @@ A Redis-inspired server built from the ground up to explore networking, protocol
 
 <div align="center">
   <a href="https://leetcode.com/u/dev_dhama/">
-    <img src="https://img.shields.io/badge/LeetCode%20Knight-1900%2B%20Rating-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=00FF88" alt="LeetCode Knight badge and 1900 plus rating" />
+    <img src="https://img.shields.io/badge/LEETCODE_KNIGHT-1900%2B_RATING-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=00FF88" alt="LeetCode Knight badge and 1900 plus rating" />
   </a>
   <a href="https://codolio.com/profile/anshdhamaa">
-    <img src="https://img.shields.io/badge/Codolio-Top%2015%20NIET-0B0F0C?style=for-the-badge&logo=codeforces&logoColor=00FF88" alt="Top 15 NIET on Codolio" />
+    <img src="https://img.shields.io/badge/CODOLIO-TOP_15_NIET-0B0F0C?style=for-the-badge&logo=codeberg&logoColor=00FF88" alt="Top 15 NIET on Codolio" />
   </a>
+  <br/><br/>
+  <img src="https://leetcard.jacoblin.cool/dev_dhama?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode statistics card" />
 </div>
 
-- Solved **1100+ DSA problems** using Java.
-- Earned the **LeetCode Knight badge** with a **1900+ contest rating**.
-- Ranked among the **Top 15 NIET students on Codolio** for competitive programming and problem-solving.
-- Completed hands-on practice in **Low-Level Design, SOLID principles, and backend design patterns**.
+<div align="center">
+  <table>
+    <tr>
+      <td>🏅 <b>LeetCode Knight</b><br/><sub>1,900+ contest rating</sub></td>
+      <td>🧠 <b>1,100+ DSA problems</b><br/><sub>Java problem solving</sub></td>
+    </tr>
+    <tr>
+      <td>📈 <b>Top 15 at NIET</b><br/><sub>Codolio competitive programming rank</sub></td>
+      <td>🧩 <b>LLD practice</b><br/><sub>SOLID principles and design patterns</sub></td>
+    </tr>
+  </table>
+</div>
 
 ## 🎯 Current Focus
 
@@ -183,7 +198,7 @@ Noida Institute of Engineering and Technology (NIET), Greater Noida
 <div align="center">
   <!-- Animated footer banner is also embedded directly in this README -->
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:103B28,100:050A07&height=120&section=footer&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:103B28,100:050A07&height=120§ion=footer&animation=fadeIn"
     width="100%"
     alt="Black and neon green footer"
   />
