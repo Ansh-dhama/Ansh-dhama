@@ -4,13 +4,28 @@
   Animated, in-README banner: Readme Typing SVG + Capsule Render (no local image files needed)
 -->
 
+<!-- ANSH DHAMA | Animated Neon Green Banner -->
+
 <div align="center">
+
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F0C,50:003B25,100:00FF88&height=220&section=header&text=ANSH%20DHAMA&fontSize=52&fontColor=00FF88&fontAlignY=38&desc=JAVA%20BACKEND%20-%20DISTRIBUTED%20SYSTEMS%20-%20APPLIED%20AI&descSize=16&descAlignY=58&animation=twinkling"
     width="100%"
-    alt="Ansh Dhama — Java Backend, Distributed Systems and Applied AI"
+    alt="Ansh Dhama Animated Banner"
   />
+
+  <br/>
+
+  <!-- Continuously typing and deleting text -->
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=00FF88&center=true&vCenter=true&width=850&height=50&lines=JAVA+BACKEND+ENGINEER;DISTRIBUTED+SYSTEMS+%26+MICROSERVICES;APPLIED+AI+%26+LLM-POWERED+SYSTEMS;BUILDING+RELIABLE+BACKEND+APPLICATIONS"
+    alt="Animated Typing Banner"
+  />
+
 </div>
+
+<br/>
 
 
 <br/>
