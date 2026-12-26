@@ -205,13 +205,20 @@ Noida Institute of Engineering and Technology (NIET), Greater Noida
 ---
 
 <div align="center">
-  <!-- Animated footer banner is also embedded directly in this README -->
+
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:103B28,100:050A07&height=120§ion=footer&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:103B28,100:050A07&height=120&section=footer&animation=fadeIn"
     width="100%"
     alt="Black and neon green footer"
   />
-  <img src="https://komarev.com/ghpvc/?username=Ansh-dhama&label=PROFILE%20VIEWS&color=00FF88&style=flat-square" alt="Profile views" />
+
+  <img
+    src="https://komarev.com/ghpvc/?username=Ansh-dhama&label=PROFILE%20VIEWS&color=00FF88&style=flat-square"
+    alt="Profile views"
+  />
+
   <br/><br/>
+
   <b>BACKEND FIRST. SYSTEMS THINKING. BUILDING WITH PURPOSE.</b>
+
 </div>
